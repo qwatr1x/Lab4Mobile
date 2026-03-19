@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Гид по Екатеринбургу</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_attractions">Достопримечательности</string>
+    <string name="nav_parks">Парки</string>
+    <string name="nav_cafes">Кафе</string>
+    <string name="nav_about">О приложении</string>
+
+    <string name="cd_menu">Открыть меню навигации</string>
+    <string name="cd_home">Главная страница</string>
+    <string name="cd_attractions">Список достопримечательностей</string>
+    <string name="cd_parks">Список парков</string>
+    <string name="cd_cafes">Список кафе</string>
+    <string name="cd_about">Страница о приложении</string>
+
+    <string name="drawer_header_title">Екатеринбург</string>
+    <string name="drawer_header_subtitle">Город-сад на Урале</string>
+    <string name="drawer_section_categories">Категории</string>
+
+    <string name="about_app">Лабораторная работа №4 по мобильной разработке</string>
+
+    <string name="home_title">Откройте Екатеринбург</string>
+    <string name="home_subtitle">Культурная столица Урала</string>
+
+    <string name="attractions_title">Главные достопримечательности</string>
+    <string name="parks_title">Красивые парки</string>
+    <string name="cafes_title">Уютные кафе</string>
+
+    <string name="place_address">Адрес</string>
+    <string name="place_work_hours">Время работы</string>
+    <string name="place_description">Описание</string>
+
+    <string name="nav_settings">Настройки</string>
+    <string name="cd_settings">Экран настроек</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_system">Системная</string>
+
+
+    <string name="place_dam_title">Плотинка</string>
+    <string name="place_dam_desc_short">Исторический пруд в центре города</string>
+    <string name="place_dam_desc_full">Плотинка — историческое сердце Екатеринбурга, созданное в 1723 году Василием Татищевым. Разделяет город на азиатскую и европейскую части.</string>
+    <string name="place_dam_address">пр. Ленина, 51</string>
+    <string name="place_dam_hours">Круглосуточно</string>
+
+    <string name="place_sevastyanov_title">Дом Севастьянова</string>
+    <string name="place_sevastyanov_desc_short">Красивый купеческий дом XIX века</string>
+    <string name="place_sevastyanov_desc_full">Архитектурный памятник, построенный в 1818 году, с потрясающим фасадом и историческим значением.</string>
+    <string name="place_sevastyanov_address">пр. Ленина, 46</string>
+    <string name="place_sevastyanov_hours">10:00–18:00, Выходной: понедельник</string>
+
+    <string name="place_drama_theatre_title">Драматический театр</string>
+    <string name="place_drama_theatre_desc_short">Знаменитый театр с уникальной архитектурой</string>
+    <string name="place_drama_theatre_desc_full">Один из красивейших театров России, известный своим своеобразным архитектурным стилем.</string>
+    <string name="place_drama_theatre_address">пр. Ленина, 47</string>
+    <string name="place_drama_theatre_hours">Касса: 10:00–19:00</string>
+
+    <string name="place_historical_square_title">Историческая площадь</string>
+    <string name="place_historical_square_desc_short">Главная площадь с памятниками и историей</string>
+    <string name="place_historical_square_desc_full">Центральная площадь с памятниками основателям города и красивой архитектурой.</string>
+    <string name="place_historical_square_address">Площадь Ленина</string>
+    <string name="place_historical_square_hours">Круглосуточно</string>
+
+    <string name="place_boris_yeltsin_title">Центр Бориса Ельцина</string>
+    <string name="place_boris_yeltsin_desc_short">Современный музей, посвящённый первому президенту России</string>
+    <string name="place_boris_yeltsin_desc_full">Современный музейный комплекс с выставками о новейшей истории России.</string>
+    <string name="place_boris_yeltsin_address">ул. Бориса Ельцина, 3</string>
+    <string name="place_boris_yeltsin_hours">12:00–20:00, Выходной: понедельник</string>
+
+
+    <string name="place_mayakovsky_title">Парк Маяковского</string>
+    <string name="place_mayakovsky_desc_short">Центральный парк с фонтанами и памятниками</string>
+    <string name="place_mayakovsky_desc_full">Красивый центральный парк с аллеями, фонтанами и памятниками известным поэтам.</string>
+    <string name="place_mayakovsky_address">ул. Маяковского, 2</string>
+    <string name="place_mayakovsky_hours">Круглосуточно</string>
+
+    <string name="place_kalinovsky_title">Калиновский парк</string>
+    <string name="place_kalinovsky_desc_short">Тихий парк с прудами и скамейками</string>
+    <string name="place_kalinovsky_desc_full">Спокойный парк, идеальный для прогулок и отдыха, с небольшими прудами и зелёными зонами.</string>
+    <string name="place_kalinovsky_address">ул. Калиновская, 15</string>
+    <string name="place_kalinovsky_hours">Круглосуточно</string>
+
+    <string name="place_waterfall_title">Парк Водопад</string>
+    <string name="place_waterfall_desc_short">Парк с искусственным водопадом и видами</string>
+    <string name="place_waterfall_desc_full">Уникальный парк с искусственным водопадом и панорамными видами на город.</string>
+    <string name="place_waterfall_address">ул. Щорса, 30</string>
+    <string name="place_waterfall_hours">Круглосуточно</string>
+
+    <string name="place_shartash_title">Озеро Шарташ</string>
+    <string name="place_shartash_desc_short">Красивое озеро с прогулочными тропами</string>
+    <string name="place_shartash_desc_full">Природное озеро с чистой водой, идеальное для прогулок, велосипедных прогулок и наслаждения природой.</string>
+    <string name="place_shartash_address">Шарташская ул.</string>
+    <string name="place_shartash_hours">Круглосуточно</string>
+
+    <string name="place_forest_park_title">Лесопарк</string>
+    <string name="place_forest_park_desc_short">Большая лесная территория для походов и пикников</string>
+    <string name="place_forest_park_desc_full">Обширный лесопарк с туристическими тропами, местами для пикников и богатой природой.</string>
+    <string name="place_forest_park_address">Лесная ул., 10</string>
+    <string name="place_forest_park_hours">Круглосуточно</string>
+
+
+    <string name="place_knigvo_title">Книгво</string>
+    <string name="place_knigvo_desc_short">Уютное кафе с книгами и отличным кофе</string>
+    <string name="place_knigvo_desc_full">Уникальное книжное кафе, где можно читать книги, наслаждаясь отличным кофе и десертами.</string>
+    <string name="place_knigvo_address">пр. Ленина, 50</string>
+    <string name="place_knigvo_hours">9:00–22:00</string>
+
+    <string name="place_sherwood_title">Кафе Sherwood</string>
+    <string name="place_sherwood_desc_short">Популярное кафе с интерьером в стиле леса</string>
+    <string name="place_sherwood_desc_full">Стильное кафе с деревянным интерьером, отличной атмосферой и вкусной едой.</string>
+    <string name="place_sherwood_address">ул. 8 Марта, 8</string>
+    <string name="place_sherwood_hours">10:00–23:00</string>
+
+    <string name="place_pyl_pl_title">Кафе Pyl$Pl</string>
+    <string name="place_pyl_pl_desc_short">Современное кафе с креативными блюдами</string>
+    <string name="place_pyl_pl_desc_full">Модное кафе с инновационной кухней и специальными кофейными напитками.</string>
+    <string name="place_pyl_pl_address">ул. Малышева, 32</string>
+    <string name="place_pyl_pl_hours">8:00–22:00</string>
+
+    <string name="place_biblioteka_title">Кафе Библиотека</string>
+    <string name="place_biblioteka_desc_short">Элегантное кафе с атмосферой библиотеки</string>
+    <string name="place_biblioteka_desc_full">Изысканное кафе, оформленное в стиле библиотеки, идеальное для встреч и работы.</string>
+    <string name="place_biblioteka_address">ул. Пушкина, 15</string>
+    <string name="place_biblioteka_hours">10:00–23:00</string>
+
+    <string name="place_kofein_title">Кафе Кофейн</string>
+    <string name="place_kofein_desc_short">Кофейня с авторским кофе и выпечкой</string>
+    <string name="place_kofein_desc_full">Уютная кофейня, специализирующаяся на качественных сортах кофе и свежей выпечке.</string>
+    <string name="place_kofein_address">ул. Революции, 20</string>
+    <string name="place_kofein_hours">8:00–21:00</string>
+</resources>
